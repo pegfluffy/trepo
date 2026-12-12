@@ -1,15 +1,15 @@
 Codename: termux
 Version: 1
-Architectures: all aarch64
+Architectures: aarch64 all
 Description: trepo repository
 Suite: trepo
-Date: Sat, 12 Dec 2026 22:20:42 UTC
+Date: Sat, 12 Dec 2026 22:37:39 UTC
 Components: stable
 MD5Sum:
  a8614e0f2779ccc93f642c563c1bdfc9 1557 stable/binary-aarch64/Packages
  edf43bdaa9fbedc2c07e6f49dccdd075 984 stable/binary-aarch64/Packages.xz
- c566f46fa418119282ad9dbd56775c3e 507 stable/binary-all/Packages
- a2c450b742fcc197dda2353fd928a5aa 472 stable/binary-all/Packages.xz
+ a192a6ed7e9b8b0df92ee102a18d5b68 507 stable/binary-all/Packages
+ 248c9f01fbb661da1218d6a4e75fc871 464 stable/binary-all/Packages.xz
  95ac7f920d486c648b9fe807e25e27d8 134166 stable/Contents-aarch64
  9262357c200688c162fa26bb29fa331f 87 stable/Contents-all
  c28ea5f9af97d4af09e63ea5850f3c99 8668 stable/Contents-aarch64.xz
@@ -17,8 +17,8 @@ MD5Sum:
 SHA1:
  59d1e9321b550420ff3e9199b9755879d6aa33a3 1557 stable/binary-aarch64/Packages
  2f0c16f005c15480a5f9490969077ee9f64e94fc 984 stable/binary-aarch64/Packages.xz
- c0aa5a78d53245c6852832c4a7f462e554a21adf 507 stable/binary-all/Packages
- a5adabeec5b620c4ea80b3d1b82faf1a4afa0c14 472 stable/binary-all/Packages.xz
+ 321da2899ce5a88b317af86f89f8fb62bbd75379 507 stable/binary-all/Packages
+ b2c3286e88471e34ebbc2df1db171b697fc4e787 464 stable/binary-all/Packages.xz
  33e54439a34e0205d2a052206af77fd4c4ea5e07 134166 stable/Contents-aarch64
  1b99eddbd0d0e8ed2fb5e8d49afbda624f1a9213 87 stable/Contents-all
  f48a9b4bfdbb8f68d33f9868b0e4e6b68b33852d 8668 stable/Contents-aarch64.xz
@@ -26,8 +26,8 @@ SHA1:
 SHA256:
  c2d3d174c27913d9d321d90f085ff5d51554718522d8a9f3af5a1a56bebfc1c0 1557 stable/binary-aarch64/Packages
  65cc581c9706b2e9077eac3a1a39f3066148cf3b9056e10ef531e42f16f33298 984 stable/binary-aarch64/Packages.xz
- 5e54cebd2ef1c9f83006fe61aab35b284eb81e2fa0a9aa367386e1f56fcc46eb 507 stable/binary-all/Packages
- abb2795fae827b076c9150a53d0a1320a47dc54f5f2a8151785d91d22d1ecca2 472 stable/binary-all/Packages.xz
+ 956f41ff0e18a146daf56f6516d9f9d2b3f20764dc9d26d827f1ce971340c95c 507 stable/binary-all/Packages
+ d832c8cb242bd1f8856d7a0e65008f33136ad1b85ce0cad3ba5798e5d6e1cf71 464 stable/binary-all/Packages.xz
  23cc3d615f9a5239e58a9475be519b66fa95bee750964965f68e9b18597d197b 134166 stable/Contents-aarch64
  8ce312937fc52682b808cde841c5b7d37f77c55096208a227acf0bdac3a2fc52 87 stable/Contents-all
  1ec627340629004ff1853e0a4c0c074e997766e1eb415dc581b3514fa2898f7b 8668 stable/Contents-aarch64.xz
@@ -35,8 +35,8 @@ SHA256:
 SHA512:
  881c5539e019f49dc6cff6f30ab6b6884738ddf5a139811b1d5d96f83323efe9c69a04c67eb6af70c5b70c79e8ca74993721b76e01bdc15f86a2395e71b7e40f 1557 stable/binary-aarch64/Packages
  eab9c442efe34eb9e7e8b7437a0ac310ab7403ab31d0c6de0046d9e398558af8cb299fe259e4cba093bf1f5f8a6b2639e3e7c1258723189f948cdb0a2ee5731d 984 stable/binary-aarch64/Packages.xz
- 8a42379369906862b026e12b67035e409007f21a2bca1e75e0db5a7646e84cdfc10ddbe7b36f121e7ab7872dc657543bbfa58cdbd7351d961ba565695cded71f 507 stable/binary-all/Packages
- 387abe1884c86da428664e86076e037b931586800994064466dcc64b0d92d3044aa36fd7da7db2370c4f0678a3ef2d409b569f4c1109fc08943ca2cb4837d15a 472 stable/binary-all/Packages.xz
+ 269c3b0d1aa0391440251a71eb5d676ed358506b9bd3838e0eb510d45bc52e7251e5f84093ba7ffce816ad02fc2160ab208264b196d3574775ddbf8aaa31aeec 507 stable/binary-all/Packages
+ 5aafc9538c10f22148be1d009e5c05fde5093e6102cb08d7e2e123141531e3016606df4cb594f03da237c687fd2ede10e07b276f2ed0ff6b3a1bcef79838ba99 464 stable/binary-all/Packages.xz
  dd09be42f13bd69f3d271a634ef96a302c788fb96c8d45597cf36a3e5f6b5a1cca2b874786c561d296e0e5015fc5271c9cc6260662352623068e884453531810 134166 stable/Contents-aarch64
  67e52e5e5ff64bccbdef63d53f2e14d70e4d7e27ca73d8a75db984552f350714ae45fc0fd213b999328108147f1c44add65ad7d9b022559c41e2afbe5801502b 87 stable/Contents-all
  b546659a39bf714963adac3f03e0313128eb9ca8951f65d8a0ffae4f7e94367a78bd3e74bf377ac572d440ea08e2435155cd543e8cfa02f5d513b014c4f06269 8668 stable/Contents-aarch64.xz
