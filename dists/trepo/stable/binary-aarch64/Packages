@@ -1,3 +1,18 @@
+Package: calc
+Architecture: aarch64
+Installed-Size: 6824
+Maintainer: @termux
+Version: 2.17.0.2-1
+Homepage: http://www.isthe.com/chongo/tech/comp/calc/
+Depends: ncurses, readline
+Description: Arbitrary precision console calculator
+Filename: dists/trepo/stable/binary-aarch64/calc_2.17.0.2-1_aarch64.deb
+Size: 839812
+MD5Sum: c99acaf376de070a4ce07e6bf3026039
+SHA1: 27d9f26204335b08e0e7e4f40612b4eba4eb09c8
+SHA256: 133ef26d334ac64b7daa26f674db39d39116ebbe38b95ba7dacdd2981402e178
+SHA512: ca782d3093db2401e6ddacf5c30b956ef8c2c9526ff0dbca374bc775e962b12798a9d65d5f4c687827bc6232f3b4c0c4d58dfce70feaa000647ad30b236c7e45
+
 Package: python
 Architecture: aarch64
 Installed-Size: 26508

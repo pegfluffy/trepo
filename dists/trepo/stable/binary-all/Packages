@@ -1,0 +1,13 @@
+Package: emoji
+Version: 1.0.0
+Architecture: all
+Maintainer: pegfluffy <joao6ag@gmail.com>
+Depends: python
+Description: Emojis on termux, with ":"!
+Filename: dists/trepo/stable/binary-all/emoji.deb
+Size: 1412
+MD5Sum: 8d35b9fa7384246c62dded2fb134621b
+SHA1: 20a41ebafa5d89adb17126e6f99e97cbe84deeb8
+SHA256: e72ab1f77f48b44d8f22f37e5a50d56e3df3d6d39ff8ef4b8336b496ac2fb4d6
+SHA512: 9269e68e70adb7998c293ac4ce0d573feaa067a3a3737244825132333153c83855966585212c6c592cae9bc7cf0d912b16873a370ac9253454ef2ffd3d8e49c6
+
