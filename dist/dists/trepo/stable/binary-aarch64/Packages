@@ -1,0 +1,19 @@
+Package: python
+Architecture: aarch64
+Installed-Size: 26508
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 3.14.10-2
+Homepage: https://python.org/
+Breaks: python2 (<= 2.7.15), python-dev
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib, zstd
+Recommends: python-ensurepip-wheels, python-pip, python-tkinter
+Replaces: python-dev
+Provides: python3
+Description: Python 3 programming language intended to enable clear programs
+Filename: dists/trepo/stable/binary-aarch64/python_3.14.10-2_aarch64.deb
+Size: 4891796
+MD5Sum: f9de0bded362940e8eac993c8f2d33bd
+SHA1: f2363244ecba2d083f7e8d4915df3325314d977f
+SHA256: 3564566fe6a74a2c3ddfb4787884f31ec3788fbb7d42b54fa6364be80a3a7b61
+SHA512: 08aa1cacfc4332c767e2bade4e4244f5d90a2c07e23393bdfe0091cba9a4e7f42a5bbc961fd51a2ef9a910ae35e51aeddd0a79dc21c15348395586e8b1b80d38
+

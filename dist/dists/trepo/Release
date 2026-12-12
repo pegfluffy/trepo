@@ -1,0 +1,27 @@
+Codename: termux
+Version: 1
+Architectures: aarch64
+Description: trepo repository
+Suite: trepo
+Date: Sat, 12 Dec 2026 20:32:59 UTC
+Components: stable
+MD5Sum:
+ 18347fecf59481cd2adeb54c63a4ad8a 943 stable/binary-aarch64/Packages
+ c83ef97d1a08398f49f9c9396f78f7da 700 stable/binary-aarch64/Packages.xz
+ a3adefb46d211254c33935c5963b8110 87468 stable/Contents-aarch64
+ 902bbfeb66ba48b4a530ed21e3539b00 6080 stable/Contents-aarch64.xz
+SHA1:
+ b03be5fde1004344696bbc11967b972460ad9641 943 stable/binary-aarch64/Packages
+ 739297d796aae9d118431b9740840a813a8c4739 700 stable/binary-aarch64/Packages.xz
+ 85befe9f13924a45c9252c4c4bccfde7e6451751 87468 stable/Contents-aarch64
+ e33b102fd5bf306c71053b48accd5771687dd8d1 6080 stable/Contents-aarch64.xz
+SHA256:
+ 4e6e4dbd14d4c101b1eb7acb312277c0e59ee5aa097347d36cfea74083374340 943 stable/binary-aarch64/Packages
+ e7de1a2fbdd437188643984c1fa639478fffd7e632788bdaf63a5dcd73c46e32 700 stable/binary-aarch64/Packages.xz
+ d65791ed1407de3ca6f9ca8dffdc43f2a2e3590ca8d22ab9b46643850e9e7d0a 87468 stable/Contents-aarch64
+ 9ddcbd4f0c1dcd78bc48be010a5dfb748a5c144741f35b6bd6302d7db6e892a2 6080 stable/Contents-aarch64.xz
+SHA512:
+ 571bcf48d5af9478661ee42e12ffa206477f759c61d12a0d649ffcc8a3be086b36f8a6cb4fde13211c9005c2f76ee252781bd6c7f9cb1c23add6da59e357553f 943 stable/binary-aarch64/Packages
+ 234cf8cbcb4b16db1520d14807dab55fdb6400abc39a38ad6f9d6e1b6b5346b41075e469328c8fd312d5d05a814e4a715860655d24da8c7ed04b65ef6ba31076 700 stable/binary-aarch64/Packages.xz
+ 60f5214cdd81065123b01d07d7ac95859a18e843fa2e0107a48804b17a2b8fffd583e1849bbb32bae77f6c9cf9424ffc9f4f2462c7ce6725aa910e68c800e9d4 87468 stable/Contents-aarch64
+ 1249dbdc547926544cf22306756faf0dfe3ab56175f903ce096f1ae82b9d87b7f95ff8875248190feac61f623ee64b81c1f8d1cb9b107ffb0f9080bd0f3965a9 6080 stable/Contents-aarch64.xz
